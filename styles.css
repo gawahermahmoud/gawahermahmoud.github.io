@@ -250,6 +250,30 @@ body { background: var(--ds-page); }
 
 .cv-button:focus-visible { outline: 2px solid var(--ds-ink); outline-offset: 3px; }
 
+
+.cv-cta-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.cv-button-secondary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 24px;
+    border: 1px solid var(--ds-ink-4);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--ds-ink);
+    font-size: 14px;
+    line-height: 1;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    transition: border-color 0.15s ease;
+}
+
+.cv-button-secondary:hover { border-color: var(--ds-ink); }
+
+.cv-button-secondary:focus-visible { outline: 2px solid var(--ds-ink); outline-offset: 3px; }
+
 .cv-cta-note { margin: 0; font-size: 12px; line-height: 18px; color: var(--ds-ink-2); }
 
 /* Wider screens */
